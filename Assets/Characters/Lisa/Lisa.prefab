@@ -1,0 +1,125 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &4560289579323853307
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: aa22acd7bc7b52448be3f8e978d9354e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: aa22acd7bc7b52448be3f8e978d9354e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: aa22acd7bc7b52448be3f8e978d9354e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: aa22acd7bc7b52448be3f8e978d9354e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: aa22acd7bc7b52448be3f8e978d9354e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: aa22acd7bc7b52448be3f8e978d9354e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: aa22acd7bc7b52448be3f8e978d9354e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: aa22acd7bc7b52448be3f8e978d9354e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: aa22acd7bc7b52448be3f8e978d9354e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: aa22acd7bc7b52448be3f8e978d9354e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: aa22acd7bc7b52448be3f8e978d9354e, type: 3}
+      propertyPath: m_Name
+      value: Lisa
+      objectReference: {fileID: 0}
+    - target: {fileID: 5866666021909216657, guid: aa22acd7bc7b52448be3f8e978d9354e, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: 2e9e065b887a136478d840e95987b7a5, type: 2}
+    - target: {fileID: 5866666021909216657, guid: aa22acd7bc7b52448be3f8e978d9354e, type: 3}
+      propertyPath: m_CullingMode
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: aa22acd7bc7b52448be3f8e978d9354e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2548253622157514379}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: aa22acd7bc7b52448be3f8e978d9354e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4251855221016905917}
+  m_SourcePrefab: {fileID: 100100000, guid: aa22acd7bc7b52448be3f8e978d9354e, type: 3}
+--- !u!1 &3713234281901765802 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: aa22acd7bc7b52448be3f8e978d9354e, type: 3}
+  m_PrefabInstance: {fileID: 4560289579323853307}
+  m_PrefabAsset: {fileID: 0}
+--- !u!136 &2548253622157514379
+CapsuleCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3713234281901765802}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Radius: 0.24
+  m_Height: 1.29
+  m_Direction: 1
+  m_Center: {x: 0, y: 0.645, z: 0}
+--- !u!114 &4251855221016905917
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3713234281901765802}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 141c32e2fc4ffb24296e3ee3131b6b6a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Character
+  characterProfile: {fileID: 11400000, guid: 07d5de654a83fab4aa9c196defee5ff6, type: 2}
+  playerController: {fileID: 0}
+  defaultSkinName: Lisa
+  startingSkinIndex: 0
+  skinVariants:
+  - {fileID: 919132149155446097, guid: fb14f7f379231c944814366fa6500847, type: 3}
+  - {fileID: 919132149155446097, guid: 91c5a76b85e12ae4e96a8437575b40e6, type: 3}
+  - {fileID: 919132149155446097, guid: 2c9548e72f68d9f46b4b8c4e2d85447d, type: 3}
+  skinDisplayNames:
+  - Lisa (Cool)
+  - Lisa (Florida)
+  - Lisa (Hockey)

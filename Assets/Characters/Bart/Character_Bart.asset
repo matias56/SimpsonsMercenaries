@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ad6c9baa2c29bc468ffec6d80864168, type: 3}
+  m_Name: Character_Bart
+  m_EditorClassIdentifier: Assembly-CSharp::SimpsonsMercenaries.Data.CharacterProfile
+  characterId: 2
+  displayName: Bart Simpson
+  re4Counterpart: Jack Krauser
+  description: 'Balanced Mercenaries loadout modeled on RE4 (2005) Krauser: Slingshot,
+    Knife and Mutated Krusty Balloon.'
+  accentColor: {r: 1, g: 0.45, b: 0.14, a: 1}
+  maxHealth: 1000
+  walkSpeed: 3
+  backwardSpeed: 2.05
+  runSpeed: 5.75
+  turnSpeedDegrees: 175
+  quickTurnDuration: 0.24
+  startingWeapons:
+  - weapon: {fileID: 11400000, guid: 61fe4be7b18567448bc34a79848ff921, type: 2}
+    startingMagazine: 10
+    startingReserve: 25
+  knifeWeapon: {fileID: 11400000, guid: 080e1960a040f9d4e9fe2cc63efe01bb, type: 2}
+  startingFragGrenades: 0
+  startingIncendiaryGrenades: 0
+  startingFlashGrenades: 3
+  startingFirstAidSprays: 1
+  startingGreenHerbs: 0
+  headStunMelee:
+    displayName: KNEE
+    moveType: 3
+    animatorTrigger: Knee
+    duration: 0.78
+    impactTime: 0.3
+    damage: 280
+    aoeRadius: 3.4
+    knockbackForce: 13
+    instantKillNonBoss: 0
+    bonusPoints: 250
+  kneeStunMelee:
+    displayName: DOUBLE KICK
+    moveType: 3
+    animatorTrigger: DoubleKick
+    duration: 0.95
+    impactTime: 0.38
+    damage: 420
+    aoeRadius: 4.1
+    knockbackForce: 15
+    instantKillNonBoss: 0
+    bonusPoints: 350
+  specialAbility: 1
+  specialDisplayName: MUTATED KRUSTY BALLOON
+  specialCooldown: 22
+  specialDamage: 2800
+  specialRadius: 4.8
+  specialDashDistance: 6.2
+  specialEffectPrefab: {fileID: 279496599554958603, guid: f3970b1874308684d9d48b8e0711dc47, type: 3}
+  characterModelPrefab: {fileID: 4512183397946881774, guid: d7a2d43618a474845ad1a513ae5e3ce0, type: 3}
+  animatorController: {fileID: 9100000, guid: ae83edea86fd74e49ab0cf8f81140a58, type: 2}
+  rightHandBoneName: Wrist_R
+  weaponGripLocalOffset: {x: 0, y: 0, z: 0}
+  weaponGripLocalEuler: {x: 26, y: 180, z: -90}
+  backgroundMusicClip: {fileID: 8300000, guid: 798360a8a9465a241ac5521f78430d41, type: 3}
+  musicVolume: 0.48
+  stageStartSfx: {fileID: 8300000, guid: 236a486c6a444d0489b489cb01953475, type: 3}
+  meleeSfx: {fileID: 8300000, guid: 254aede1b31688b408ff83f596f016f0, type: 3}
+  hurtSfx: {fileID: 8300000, guid: b48f9b1341fc7e744abe8f008d9f8300, type: 3}
+  healSfx: {fileID: 8300000, guid: 61b66dd4e0f5f3942a4fa160e60ebe49, type: 3}
+  victorySfx: {fileID: 8300000, guid: 5f5ce60a3669e8a46a6e12b595315cdb, type: 3}
+  deathSfx: {fileID: 8300000, guid: 65d31945f228d8446930f303ff5ab441, type: 3}
+  gunOverrideSfx: {fileID: 8300000, guid: 74d09e3f9215eaf4d8490e232240e2c3, type: 3}
+  specialAbilitySfx: {fileID: 8300000, guid: cdaa4c0e8b59e5a43a251320bdd08e9e, type: 3}

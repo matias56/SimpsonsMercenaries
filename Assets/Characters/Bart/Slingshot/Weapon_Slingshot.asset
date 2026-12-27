@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 861596fa72018094ebc7f69c225bca3c, type: 3}
+  m_Name: Weapon_Slingshot
+  m_EditorClassIdentifier: Assembly-CSharp::SimpsonsMercenaries.Data.WeaponData
+  weaponId: bart_slingshot
+  displayName: Slingshot
+  category: 5
+  grenadeType: 0
+  ammoLootType: 5
+  animatorWeaponStyle: 1
+  placeholderShape: 5
+  placeholderColor: {r: 0.52, g: 0.28, b: 0.12, a: 1}
+  laserColor: {r: 1, g: 0.14, b: 0.06, a: 0.92}
+  muzzleFlashColor: {r: 1, g: 0.72, b: 0.24, a: 1}
+  customModelPrefab: {fileID: 44751006936436889, guid: 2ed10e6d8ee3cbf42a887c129c8e8acf, type: 3}
+  modelLocalOffset: {x: 0, y: 0, z: 0}
+  modelLocalEuler: {x: 90, y: 0, z: 0}
+  modelLocalScale: {x: 1, y: 1, z: 1}
+  damage: 620
+  headshotMultiplier: 2.2
+  legMultiplier: 0.9
+  headStunChance: 0.95
+  legStunChance: 0.95
+  knockbackForce: 8.5
+  knockdownOnHit: 0
+  floorStunDuration: 0
+  range: 75
+  pelletsPerShot: 1
+  spreadAngle: 0.2
+  maxPenetrations: 2
+  shotgunCloseBlastRange: 6.5
+  shotgunCloseBlastHalfAngle: 30
+  shotgunCloseBlastVerticalAngle: 26
+  shotgunCloseBlastDamageScale: 0.9
+  shotgunFullDamageRange: 10
+  shotgunMinRangeDamageMultiplier: 0.45
+  automatic: 0
+  fireInterval: 0.72
+  magazineCapacity: 10
+  reloadDuration: 1.25
+  pickupAmmoAmount: 10
+  cameraRecoilKick: 1.6
+  aimSwayMultiplier: 0.8
+  meleeArcAngle: 95
+  meleeReach: 2.4
+  grenadeThrowForce: 16
+  grenadeBlastRadius: 7
+  grenadeFuseTime: 2.1
+  grenadeReleaseNormalizedTime: 0.4
+  grenadeReleaseDelay: 0.85
+  grenadeRecoverNormalizedTime: 0.78
+  grenadeThrowDuration: 1.65

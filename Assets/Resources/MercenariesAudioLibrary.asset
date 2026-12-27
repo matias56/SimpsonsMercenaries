@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 925fefe1cd78f7e429d8bdae4d919dc7, type: 3}
+  m_Name: MercenariesAudioLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::SimpsonsMercenaries.Data.MercenariesAudioLibrary
+  menuMusicClip: {fileID: 8300000, guid: 7e38d0dc7bca8e04b8994e4a7660f59c, type: 3}
+  handgunClip: {fileID: 8300000, guid: 419feed8ba4eeef4f9d8461f8d97379e, type: 3}
+  shotgunClip: {fileID: 8300000, guid: d439dd79940fbe242aa0a2eef81719e1, type: 3}
+  smgClip: {fileID: 8300000, guid: 174a59339d5e8444093a49ec458214bc, type: 3}
+  rifleClip: {fileID: 8300000, guid: 6da4c34de8a740649a7fd721cd3034fe, type: 3}
+  magnumClip: {fileID: 8300000, guid: eb9fae0fcda0a264abec1eee8bd8d1a0, type: 3}
+  bowClip: {fileID: 8300000, guid: 31df47e138bb5aa4b8b872d83e99b7da, type: 3}
+  knifeClip: {fileID: 8300000, guid: 765478b642e05ca4383c4532174b83f4, type: 3}
+  grenadeThrowClip: {fileID: 8300000, guid: efa072f9d116ebb4986a67d524cb36bf, type: 3}
+  emptyClickClip: {fileID: 8300000, guid: d125699156ff39544bb1ba7976138abf, type: 3}
+  reloadClip: {fileID: 8300000, guid: e42c47fcbed95ec43b9631e2fec45ff7, type: 3}
+  meleeHitClip: {fileID: 8300000, guid: 364ed751773f1e944935c76755f131ee, type: 3}
+  heavyMeleeClip: {fileID: 8300000, guid: 37ab9b84e2a37784ba95ecf74c09b1f3, type: 3}
+  headshotClip: {fileID: 8300000, guid: 2f5db24b5d3eb9e428cbf56c7cfe559b, type: 3}
+  enemyHitClip: {fileID: 8300000, guid: d880e84782245e446bd2c4d80e7cc89a, type: 3}
+  playerHurtClip: {fileID: 8300000, guid: d563f23a905501247beba5e58f5bd625, type: 3}
+  explosionClip: {fileID: 8300000, guid: 99812a21efae93d4f95aed1b62ac724b, type: 3}
+  flashbangClip: {fileID: 8300000, guid: e31cc0d87677ce34a8a8a14f61df6e28, type: 3}
+  pickupClip: {fileID: 8300000, guid: bb33a23d3a5f72840bb0970f91dd990e, type: 3}
+  timeBonusClip: {fileID: 8300000, guid: 0b983a141adf18a4dbd508fb8fde2580, type: 3}
+  bonusTimeStartClip: {fileID: 8300000, guid: 0b983a141adf18a4dbd508fb8fde2580, type: 3}
+  healClip: {fileID: 8300000, guid: fdfcab09728bd264382aadd2eb3d21a7, type: 3}
+  bossWarningClip: {fileID: 8300000, guid: 0064e60770d54c7448a6cc7fce64c07e, type: 3}
+  tickClip: {fileID: 8300000, guid: 38c3ee2a8c70d84428f2403d78a68414, type: 3}
+  victoryClip: {fileID: 8300000, guid: 856f385604be86a469874aad3ce189ba, type: 3}
+  gameOverClip: {fileID: 8300000, guid: dd76de6369a1b0748838169b7ceaad2b, type: 3}
+  menuClickClip: {fileID: 8300000, guid: 2ea89d8a9036276408f0e01c03fcfa17, type: 3}
+  menuLockedClip: {fileID: 8300000, guid: 4a1f242823130e54c89b24816d39b3e4, type: 3}

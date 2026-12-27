@@ -1,0 +1,491 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &199613116107850118
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8564349795254019372}
+  - component: {fileID: 7347634117268481348}
+  - component: {fileID: 8708594281058867497}
+  m_Layer: 0
+  m_Name: HeadHitbox
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8564349795254019372
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 199613116107850118}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 1.48, z: 0.21}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4709832539648639059}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!135 &7347634117268481348
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 199613116107850118}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.25
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &8708594281058867497
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 199613116107850118}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 22c05f02313faaf479a2ba3a6aa28c37, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SimpsonsMercenaries.Enemies.EnemyHitbox
+  zoneType: 0
+  enemy: {fileID: 6724835601033536573}
+--- !u!1 &4233562442814437823
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8325362236738024693}
+  - component: {fileID: 347662607200733736}
+  - component: {fileID: 2725582590415385023}
+  m_Layer: 0
+  m_Name: LegsHitbox
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8325362236738024693
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4233562442814437823}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0.252, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4709832539648639059}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!136 &347662607200733736
+CapsuleCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4233562442814437823}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Radius: 0.28
+  m_Height: 0.84
+  m_Direction: 1
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &2725582590415385023
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4233562442814437823}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 22c05f02313faaf479a2ba3a6aa28c37, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SimpsonsMercenaries.Enemies.EnemyHitbox
+  zoneType: 2
+  enemy: {fileID: 6724835601033536573}
+--- !u!1 &7101264013828863727
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4129994758469037067}
+  - component: {fileID: 7080232652697036668}
+  - component: {fileID: 238227584270207791}
+  m_Layer: 0
+  m_Name: TorsoHitbox
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4129994758469037067
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7101264013828863727}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0.94, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4709832539648639059}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &7080232652697036668
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7101264013828863727}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.5, y: 0.56, z: 0.36}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &238227584270207791
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7101264013828863727}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 22c05f02313faaf479a2ba3a6aa28c37, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SimpsonsMercenaries.Enemies.EnemyHitbox
+  zoneType: 1
+  enemy: {fileID: 6724835601033536573}
+--- !u!1001 &5104292244981557176
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 1dca5a93938b5f54e81560aaa8344613, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 1dca5a93938b5f54e81560aaa8344613, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 1dca5a93938b5f54e81560aaa8344613, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 1dca5a93938b5f54e81560aaa8344613, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 1dca5a93938b5f54e81560aaa8344613, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 1dca5a93938b5f54e81560aaa8344613, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 1dca5a93938b5f54e81560aaa8344613, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 1dca5a93938b5f54e81560aaa8344613, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 1dca5a93938b5f54e81560aaa8344613, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 1dca5a93938b5f54e81560aaa8344613, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 1dca5a93938b5f54e81560aaa8344613, type: 3}
+      propertyPath: m_Name
+      value: Zombie
+      objectReference: {fileID: 0}
+    - target: {fileID: 2928798254583927518, guid: 1dca5a93938b5f54e81560aaa8344613, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4300000, guid: 7ae2295e985fc9e42b6be2ddedebad0d, type: 2}
+    - target: {fileID: 2928798254583927518, guid: 1dca5a93938b5f54e81560aaa8344613, type: 3}
+      propertyPath: m_AABB.m_Center.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2928798254583927518, guid: 1dca5a93938b5f54e81560aaa8344613, type: 3}
+      propertyPath: m_AABB.m_Center.y
+      value: 0.95
+      objectReference: {fileID: 0}
+    - target: {fileID: 2928798254583927518, guid: 1dca5a93938b5f54e81560aaa8344613, type: 3}
+      propertyPath: m_AABB.m_Center.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2928798254583927518, guid: 1dca5a93938b5f54e81560aaa8344613, type: 3}
+      propertyPath: m_AABB.m_Extent.x
+      value: 1.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 2928798254583927518, guid: 1dca5a93938b5f54e81560aaa8344613, type: 3}
+      propertyPath: m_AABB.m_Extent.y
+      value: 1.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 2928798254583927518, guid: 1dca5a93938b5f54e81560aaa8344613, type: 3}
+      propertyPath: m_AABB.m_Extent.z
+      value: 1.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 2928798254583927518, guid: 1dca5a93938b5f54e81560aaa8344613, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: e8ad91d0ca2a0284fa65b2c80695f72b, type: 2}
+    - target: {fileID: 2928798254583927518, guid: 1dca5a93938b5f54e81560aaa8344613, type: 3}
+      propertyPath: 'm_Materials.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2100000, guid: becb940ca486dcc4190fae9f4cec3428, type: 2}
+    - target: {fileID: 5866666021909216657, guid: 1dca5a93938b5f54e81560aaa8344613, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: 28a384324395c7c468481a91f24f2e36, type: 2}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: 1dca5a93938b5f54e81560aaa8344613, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8564349795254019372}
+    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: 1dca5a93938b5f54e81560aaa8344613, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4129994758469037067}
+    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: 1dca5a93938b5f54e81560aaa8344613, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8325362236738024693}
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 1dca5a93938b5f54e81560aaa8344613, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5955039927697430325}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 1dca5a93938b5f54e81560aaa8344613, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8790773965680185771}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 1dca5a93938b5f54e81560aaa8344613, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5991721401072500336}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 1dca5a93938b5f54e81560aaa8344613, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7576397022054749109}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 1dca5a93938b5f54e81560aaa8344613, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6724835601033536573}
+  m_SourcePrefab: {fileID: 100100000, guid: 1dca5a93938b5f54e81560aaa8344613, type: 3}
+--- !u!95 &1710386446296717865 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 5866666021909216657, guid: 1dca5a93938b5f54e81560aaa8344613, type: 3}
+  m_PrefabInstance: {fileID: 5104292244981557176}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &4709832539648639059 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 1dca5a93938b5f54e81560aaa8344613, type: 3}
+  m_PrefabInstance: {fileID: 5104292244981557176}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &5338875595065727721 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 1dca5a93938b5f54e81560aaa8344613, type: 3}
+  m_PrefabInstance: {fileID: 5104292244981557176}
+  m_PrefabAsset: {fileID: 0}
+--- !u!54 &5955039927697430325
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5338875595065727721}
+  serializedVersion: 5
+  m_Mass: 70
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 1
+  m_Interpolate: 1
+  m_Constraints: 80
+  m_CollisionDetection: 0
+--- !u!114 &8790773965680185771
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5338875595065727721}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb6872c3ca6236642946c256e31ee959, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SimpsonsMercenaries.Enemies.ZombieAnimatorBridge
+  animator: {fileID: 1710386446296717865}
+--- !u!114 &5991721401072500336
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5338875595065727721}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c0091657a92d88746b92c14668a4b7b1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SimpsonsMercenaries.Enemies.ZombieSkinController
+  targetRenderer: {fileID: 7958767357146068326}
+  visualScaleTarget: {fileID: 4709832539648639059}
+  randomizeOnSpawn: 1
+  defaultSkinIndex: 0
+  skinVariants:
+  - skinName: Zombie Female 1
+    skinnedMesh: {fileID: 4300000, guid: 7ae2295e985fc9e42b6be2ddedebad0d, type: 2}
+    materials:
+    - {fileID: 2100000, guid: e8ad91d0ca2a0284fa65b2c80695f72b, type: 2}
+    - {fileID: 2100000, guid: becb940ca486dcc4190fae9f4cec3428, type: 2}
+    scaleMultiplier: {x: 1, y: 1, z: 1}
+  - skinName: Zombie Female 5 (Dress)
+    skinnedMesh: {fileID: 4300000, guid: 823ca82b1b2a942478f7e19ec69f4156, type: 2}
+    materials:
+    - {fileID: 2100000, guid: e8ad91d0ca2a0284fa65b2c80695f72b, type: 2}
+    - {fileID: 2100000, guid: becb940ca486dcc4190fae9f4cec3428, type: 2}
+    - {fileID: 2100000, guid: 2e807f983fe154e4a8e49204bc4869b7, type: 2}
+    scaleMultiplier: {x: 1, y: 1, z: 1}
+  - skinName: Zombie Male 1
+    skinnedMesh: {fileID: 4300000, guid: 8aab3610f0bd406409f76db8c833f535, type: 2}
+    materials:
+    - {fileID: 2100000, guid: e8ad91d0ca2a0284fa65b2c80695f72b, type: 2}
+    - {fileID: 2100000, guid: becb940ca486dcc4190fae9f4cec3428, type: 2}
+    scaleMultiplier: {x: 1, y: 1, z: 1}
+  - skinName: Zombie Male 3
+    skinnedMesh: {fileID: 4300000, guid: 9a6e33fffd376594c9d7fbec0bc54af1, type: 2}
+    materials:
+    - {fileID: 2100000, guid: e8ad91d0ca2a0284fa65b2c80695f72b, type: 2}
+    - {fileID: 2100000, guid: becb940ca486dcc4190fae9f4cec3428, type: 2}
+    scaleMultiplier: {x: 1, y: 1, z: 1}
+  - skinName: Zombie Male 4 (Heavy)
+    skinnedMesh: {fileID: 4300000, guid: 2519180f009f29a4ab1a508e2d184d72, type: 2}
+    materials:
+    - {fileID: 2100000, guid: e8ad91d0ca2a0284fa65b2c80695f72b, type: 2}
+    - {fileID: 2100000, guid: becb940ca486dcc4190fae9f4cec3428, type: 2}
+    scaleMultiplier: {x: 1, y: 1, z: 1}
+--- !u!195 &7576397022054749109
+NavMeshAgent:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5338875595065727721}
+  m_Enabled: 1
+  m_AgentTypeID: 0
+  m_Radius: 0.5
+  m_Speed: 3.5
+  m_Acceleration: 8
+  avoidancePriority: 50
+  m_AngularSpeed: 120
+  m_StoppingDistance: 0
+  m_AutoTraverseOffMeshLink: 1
+  m_AutoBraking: 1
+  m_AutoRepath: 1
+  m_Height: 2
+  m_BaseOffset: 0
+  m_WalkableMask: 4294967295
+  m_ObstacleAvoidanceType: 4
+--- !u!114 &6724835601033536573
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5338875595065727721}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3a330281ed3d01b49b0e263c1b750478, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SimpsonsMercenaries.Enemies.MercenaryEnemy
+  archetype: {fileID: 11400000, guid: a9c4b2e8d71f40389b2c6e5d1f3a8012, type: 2}
+  lootPickupPrefab: {fileID: 0}
+  flashGrenadeData: {fileID: 0}
+  handGrenadeData: {fileID: 0}
+  detectionRange: 100
+  attackImpactNormalizedTime: 0.35
+  attackRecoverNormalizedTime: 0.78
+  hitReactionCooldown: 0.85
+  knockdownGroundPause: 0.35
+  shotgunFloorStunPause: 1.35
+  knockdownMinLaunchSpeed: 7
+  bindHitboxesToBonesAtRuntime: 1
+  animatorBridge: {fileID: 8790773965680185771}
+  skinController: {fileID: 5991721401072500336}
+  chainsawBoss: {fileID: 0}
+  visualRoot: {fileID: 0}
+  headVisual: {fileID: 0}
+  torsoVisual: {fileID: 0}
+  statusHaloRenderer: {fileID: 0}
+  flashRenderers: []
+--- !u!137 &7958767357146068326 stripped
+SkinnedMeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 2928798254583927518, guid: 1dca5a93938b5f54e81560aaa8344613, type: 3}
+  m_PrefabInstance: {fileID: 5104292244981557176}
+  m_PrefabAsset: {fileID: 0}

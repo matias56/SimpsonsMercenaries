@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 861596fa72018094ebc7f69c225bca3c, type: 3}
+  m_Name: Knife
+  m_EditorClassIdentifier: Assembly-CSharp::SimpsonsMercenaries.Data.WeaponData
+  weaponId: combat_knife
+  displayName: Combat Knife
+  category: 6
+  grenadeType: 0
+  ammoLootType: 0
+  animatorWeaponStyle: 2
+  placeholderShape: 6
+  placeholderColor: {r: 0.75, g: 0.78, b: 0.82, a: 1}
+  laserColor: {r: 1, g: 0.08, b: 0.08, a: 0.9}
+  muzzleFlashColor: {r: 1, g: 0.8, b: 0.35, a: 1}
+  customModelPrefab: {fileID: 2598224000470777686, guid: 5111b4549ac62a34ba4eb44c4bbd1cee, type: 3}
+  modelLocalOffset: {x: -0.01, y: -0.07, z: -0.14}
+  modelLocalEuler: {x: 0, y: 180, z: 90}
+  modelLocalScale: {x: 0.72, y: 0.72, z: 0.72}
+  damage: 95
+  headshotMultiplier: 2
+  legMultiplier: 0.85
+  headStunChance: 0.75
+  legStunChance: 0.7
+  knockbackForce: 3.5
+  range: 65
+  pelletsPerShot: 1
+  spreadAngle: 0.6
+  maxPenetrations: 1
+  automatic: 0
+  fireInterval: 0.55
+  magazineCapacity: 15
+  reloadDuration: 1.45
+  pickupAmmoAmount: 15
+  cameraRecoilKick: 1.2
+  aimSwayMultiplier: 1
+  meleeArcAngle: 100
+  meleeReach: 2.45
+  grenadeThrowForce: 16
+  grenadeBlastRadius: 7
+  grenadeFuseTime: 2.1
+  grenadeReleaseNormalizedTime: 0.4
+  grenadeReleaseDelay: 0.85
+  grenadeRecoverNormalizedTime: 0.78
+  grenadeThrowDuration: 1.65

@@ -1,0 +1,9 @@
+newmtl apu_H_Fixed_HEAD_eyeball_m
+Kd 1 1 1
+map_Kd eyeballA.bmp.0.png
+newmtl char_swatches_lit_m
+Kd 1 1 1
+map_Kd char_swatches_lit.bmp.png
+newmtl logo_m
+Kd 1 1 1
+map_Kd logo.bmp.png

@@ -1,0 +1,3 @@
+newmtl gasPump_m
+Kd 1 1 1
+map_Kd gasPump.bmp.png

@@ -1,0 +1,148 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &3629645341890235327
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2af01419fbf18984ba3d64f61bc56c89, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2af01419fbf18984ba3d64f61bc56c89, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2af01419fbf18984ba3d64f61bc56c89, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2af01419fbf18984ba3d64f61bc56c89, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2af01419fbf18984ba3d64f61bc56c89, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2af01419fbf18984ba3d64f61bc56c89, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2af01419fbf18984ba3d64f61bc56c89, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2af01419fbf18984ba3d64f61bc56c89, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2af01419fbf18984ba3d64f61bc56c89, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2af01419fbf18984ba3d64f61bc56c89, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 2af01419fbf18984ba3d64f61bc56c89, type: 3}
+      propertyPath: m_Name
+      value: Bart
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 2af01419fbf18984ba3d64f61bc56c89, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8688284256026948621}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 2af01419fbf18984ba3d64f61bc56c89, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3760547905627205564}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 2af01419fbf18984ba3d64f61bc56c89, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3756514122206339493}
+  m_SourcePrefab: {fileID: 100100000, guid: 2af01419fbf18984ba3d64f61bc56c89, type: 3}
+--- !u!1 &4512183397946881774 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 2af01419fbf18984ba3d64f61bc56c89, type: 3}
+  m_PrefabInstance: {fileID: 3629645341890235327}
+  m_PrefabAsset: {fileID: 0}
+--- !u!136 &8688284256026948621
+CapsuleCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4512183397946881774}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Radius: 0.2
+  m_Height: 1.2402563
+  m_Direction: 1
+  m_Center: {x: 0, y: 0.6234193, z: 0}
+--- !u!114 &3760547905627205564
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4512183397946881774}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 141c32e2fc4ffb24296e3ee3131b6b6a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Character
+  characterProfile: {fileID: 11400000, guid: 088a8ac1d08ad964e92ad856eab4b891, type: 2}
+  playerController: {fileID: 0}
+  defaultSkinName: Bart
+  startingSkinIndex: 0
+  skinVariants:
+  - {fileID: 3817838296926170357, guid: a7abf57b29291ca43bf5b7c254dac02a, type: 3}
+  - {fileID: 919132149155446097, guid: ce1dfca7fe9307a4182063a24bbc03ac, type: 3}
+  - {fileID: 919132149155446097, guid: 62887c056fde3024c922c16ec4c1b1e4, type: 3}
+  - {fileID: 919132149155446097, guid: 1fd7dd9199685a34a9350871ea978eeb, type: 3}
+  - {fileID: 919132149155446097, guid: bd09a597ceee68a4399b1cb23aca70bb, type: 3}
+  - {fileID: 919132149155446097, guid: a0f628c09896b9d4a9d0a0e6209b6c73, type: 3}
+  skinDisplayNames:
+  - Bartman
+  - Bart (Football)
+  - Hugo
+  - Bart (Navy)
+  - Bart (Ninja)
+  - Bart (Tall)
+--- !u!95 &3756514122206339493
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4512183397946881774}
+  m_Enabled: 1
+  m_Avatar: {fileID: 9000000, guid: 2af01419fbf18984ba3d64f61bc56c89, type: 3}
+  m_Controller: {fileID: 9100000, guid: ae83edea86fd74e49ab0cf8f81140a58, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0

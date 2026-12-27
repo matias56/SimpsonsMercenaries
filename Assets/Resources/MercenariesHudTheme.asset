@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d0df5fe83d03304bb20b9b3d8ea6ee0, type: 3}
+  m_Name: MercenariesHudTheme
+  m_EditorClassIdentifier: Assembly-CSharp::SimpsonsMercenaries.Data.MercenariesHudTheme
+  hudFont: {fileID: 12800000, guid: 49e14b9661ff8824ba7260c81321ae32, type: 3}
+  simpsonsTitleFont: {fileID: 12800000, guid: 60c30826710ed604f87105dd27a09b15, type: 3}
+  handgunBulletsIcon: {fileID: 21300000, guid: 29d2d51600cf917439e4e380db1ab0ed, type: 3}
+  shotgunShellsIcon: {fileID: 21300000, guid: 64da1543b8b9090439bc9ff65df413ce, type: 3}
+  pebblesIcon: {fileID: 21300000, guid: 1f9b98d2a98747d4b8d8bb5cd06c96c9, type: 3}
+  donutIcon: {fileID: 21300000, guid: a673a0996633bb54184ad0601b71c788, type: 3}
+  duffCanIcon: {fileID: 21300000, guid: 088ac8b9f7bef264bac471148b0fc4c0, type: 3}
+  fragGrenadeIcon: {fileID: 21300000, guid: c5f0417a6a767864a99bbf3c71649e0c, type: 3}
+  incendiaryGrenadeIcon: {fileID: 21300000, guid: d92032fb4ca12a44ca8295e7fbe916dd, type: 3}
+  flashGrenadeIcon: {fileID: 21300000, guid: d6ba3342d21195d4aaec99b58db35b36, type: 3}
+  homerPortrait: {fileID: -1078878782, guid: 51a6b8288fdb52f458198519870cbc9a, type: 3}
+  margePortrait: {fileID: 1018919665, guid: 51a6b8288fdb52f458198519870cbc9a, type: 3}
+  bartPortrait: {fileID: 1897431150, guid: 51a6b8288fdb52f458198519870cbc9a, type: 3}
+  apuPortrait: {fileID: -9029944444022364525, guid: 51a6b8288fdb52f458198519870cbc9a, type: 3}
+  lisaPortrait: {fileID: -2118113223, guid: 51a6b8288fdb52f458198519870cbc9a, type: 3}
+  menuMusicClip: {fileID: 8300000, guid: 7e38d0dc7bca8e04b8994e4a7660f59c, type: 3}

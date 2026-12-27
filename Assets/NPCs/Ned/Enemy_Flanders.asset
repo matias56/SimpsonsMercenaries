@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fc3b4ab5cb3819a47bd1d860ef64ace7, type: 3}
+  m_Name: Enemy_Flanders
+  m_EditorClassIdentifier: Assembly-CSharp::SimpsonsMercenaries.Data.EnemyArchetypeData
+  archetypeId: flanders
+  displayName: Chainsaw Flanders
+  isMiniBoss: 1
+  maxHealth: 2000
+  baseScore: 1000
+  moveSpeed: 3.35
+  chaseAcceleration: 12
+  stoppingDistance: 1.65
+  attackDamage: 420
+  attackRange: 2
+  attackWindup: 0.52
+  attackCooldown: 1
+  stunDuration: 2
+  immuneToInstantKillMelee: 1
+  knockbackResistance: 0.65
+  modelScale: {x: 1, y: 1, z: 1}
+  torsoColor: {r: 0.32, g: 0.36, b: 0.28, a: 1}
+  headColor: {r: 0.95, g: 0.8, b: 0.2, a: 1}
+  legsColor: {r: 0.18, g: 0.22, b: 0.34, a: 1}
+  weaponColor: {r: 0.65, g: 0.2, b: 0.15, a: 1}
+  customModelPrefab: {fileID: 5338875595065727721, guid: cc249d3e43dc5f84687345aedc551971, type: 3}
+  lootDropChance: 1

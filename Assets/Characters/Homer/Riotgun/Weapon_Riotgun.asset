@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 861596fa72018094ebc7f69c225bca3c, type: 3}
+  m_Name: Weapon_Riotgun
+  m_EditorClassIdentifier: Assembly-CSharp::SimpsonsMercenaries.Data.WeaponData
+  weaponId: riotgun
+  displayName: Riotgun
+  category: 1
+  grenadeType: 0
+  ammoLootType: 1
+  animatorWeaponStyle: 1
+  placeholderShape: 1
+  placeholderColor: {r: 0.18, g: 0.18, b: 0.2, a: 1}
+  laserColor: {r: 1, g: 0.08, b: 0.08, a: 0.9}
+  muzzleFlashColor: {r: 1, g: 0.8, b: 0.35, a: 1}
+  customModelPrefab: {fileID: 4476113198854639955, guid: 7ba523c74a207ee4da6cc6052784a6e3, type: 3}
+  modelLocalOffset: {x: 0, y: 0, z: 0}
+  modelLocalEuler: {x: 90, y: 0, z: 0}
+  modelLocalScale: {x: 1, y: 1, z: 1}
+  damage: 35
+  headshotMultiplier: 2
+  legMultiplier: 0.85
+  headStunChance: 0.85
+  legStunChance: 0.85
+  knockbackForce: 10
+  knockdownOnHit: 1
+  floorStunDuration: 1.35
+  range: 45
+  pelletsPerShot: 12
+  spreadAngle: 6
+  maxPenetrations: 3
+  shotgunCloseBlastRange: 6.5
+  shotgunCloseBlastHalfAngle: 30
+  shotgunCloseBlastVerticalAngle: 26
+  shotgunCloseBlastDamageScale: 0.9
+  shotgunFullDamageRange: 10
+  shotgunMinRangeDamageMultiplier: 0.45
+  automatic: 0
+  fireInterval: 1.5
+  magazineCapacity: 17
+  reloadDuration: 1.45
+  pickupAmmoAmount: 15
+  cameraRecoilKick: 2.8
+  aimSwayMultiplier: 1
+  meleeArcAngle: 95
+  meleeReach: 2.4
+  grenadeThrowForce: 16
+  grenadeBlastRadius: 7
+  grenadeFuseTime: 2.1
+  grenadeReleaseNormalizedTime: 0.4
+  grenadeReleaseDelay: 0.85
+  grenadeRecoverNormalizedTime: 0.78
+  grenadeThrowDuration: 1.65
